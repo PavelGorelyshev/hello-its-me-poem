@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2jzagdef09bx8.js"
+3:I[83867,["$2"],"Navigation"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+:HL["/_next/static/chunks/2udoh4pxy1jos.css","style"]
+7:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"reader","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","a",null,{"className":"button","href":"/contents/","children":"К содержанию →"}]]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$7"}}]]
+8:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2udoh4pxy1jos.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2jzagdef09bx8.js","async":true}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","header",null,{"children":[["$","a",null,{"href":"/","className":"brand","aria-label":"Hello, it’s me. Обложка.","children":"Hello, it’s me"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","section",null,{"className":"reader","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","a",null,{"className":"button","href":"/contents/","children":"К содержанию →"}]]}],[]]}]}],["$","footer",null,{"children":[["$","span",null,{"children":"Миша Горелышев"}],["$","a",null,{"href":"/","children":"К обложке ↑"}]]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f4ed"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","meta","0",{"name":"author","content":"Миша Горелышев"}],["$","meta","1",{"name":"robots","content":"noindex"}]]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$7"}},"u":"$@15","b":"AZzZHfaR1Lhe1H6AZkYeL"}
+e:null
+7:300
+15:true
+7:C
+9:"$undefined"
+6:"$undefined"
+14:"$undefined"
+f:"$undefined"

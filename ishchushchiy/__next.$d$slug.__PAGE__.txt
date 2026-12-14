@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2jzagdef09bx8.js"
+3:"/_next/static/chunks/2-ue40fbvxqhl.js"
+4:I[83867,["$2","$3"],"Navigation"]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+d:I[22016,["$2","$3"],""]
+e:I[83867,["$2","$3"],"Share"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+:HL["/_next/static/chunks/2udoh4pxy1jos.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"reader","children":[["$","div",null,{"className":"meta","children":[["$","a",null,{"href":"/contents/","children":"Poem"}]," / ","22 декабря 2018"]}],["$","h1",null,{"children":[["$","span",null,{"className":"icon","children":"🔍"}],"Ищущий"]}],"$undefined",["$","article",null,{"children":"И ищущий найдёт то, что не ищет\nА тот кто не искал, подвинется назад\nА кто-то в поиске ещё. Что может – выжмет\nИное даже. Может лучше чем искал"}],"$undefined","$undefined",["$","div",null,{"className":"reader-nav","children":[["$","$Ld",null,{"prefetch":false,"href":"/a-pofigu/","children":"← Назад"}],["$","$Le","ishchushchiy",{"slug":"ishchushchiy"}],["$","$Ld",null,{"prefetch":false,"href":"/kazhdoe-pokolenie/","children":"Дальше →"}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2-ue40fbvxqhl.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"ishchushchiy","s":["album","contents","years"]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2udoh4pxy1jos.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2jzagdef09bx8.js","async":true}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","header",null,{"children":[["$","a",null,{"href":"/","className":"brand","aria-label":"Hello, it’s me. Обложка.","children":"Hello, it’s me"}],["$","$L4",null,{}]]}],["$","main",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"reader","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","a",null,{"className":"button","href":"/contents/","children":"К содержанию →"}]]}],[]]}]}],["$","footer",null,{"children":[["$","span",null,{"children":"Миша Горелышев"}],["$","a",null,{"href":"/","children":"К обложке ↑"}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f4ed"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ищущий · Hello, it’s me"}],["$","meta","1",{"name":"description","content":"И ищущий найдёт то, что не ищет · А тот кто не искал, подвинется назад"}],["$","meta","2",{"name":"author","content":"Миша Горелышев"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","link","4",{"rel":"canonical","href":"https://poem.harelyshau.dev/ishchushchiy/"}],["$","meta","5",{"property":"og:title","content":"Ищущий · Hello, it’s me"}],["$","meta","6",{"property":"og:description","content":"И ищущий найдёт то, что не ищет · А тот кто не искал, подвинется назад"}],["$","meta","7",{"property":"og:url","content":"https://poem.harelyshau.dev/ishchushchiy/"}],["$","meta","8",{"property":"og:site_name","content":"Hello, it’s me"}],["$","meta","9",{"property":"og:locale","content":"ru_RU"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Ищущий · Hello, it’s me"}],["$","meta","12",{"name":"twitter:description","content":"И ищущий найдёт то, что не ищет · А тот кто не искал, подвинется назад"}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$8"}},"u":"$@18","b":"AZzZHfaR1Lhe1H6AZkYeL"}
+11:null
+8:300
+18:true
+8:C
+a:"$undefined"
+7:"$undefined"
+17:"$undefined"
+12:"$undefined"

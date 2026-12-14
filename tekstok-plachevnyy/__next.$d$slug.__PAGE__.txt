@@ -1,0 +1,123 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2jzagdef09bx8.js"
+3:"/_next/static/chunks/2-ue40fbvxqhl.js"
+4:I[83867,["$2","$3"],"Navigation"]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+16:"$Sreact.suspense"
+:HL["/_next/static/chunks/2udoh4pxy1jos.css","style"]
+8:X
+b:X
+b:C
+d:T129c,Он вернулся из дома. Домой. Там где дома
+Не чувствовал себя спокойно
+Откуда сбежать он хотел. До истомы
+Потому что устал. Одиноко
+
+Он плевался людьми, посылал кого знал
+Как хотел и куда, без разбора
+Все вернет думал он. Не пропустит и дня
+Без задумки великой, весомой
+
+Перестал в один миг он любезнейшим быть
+И заметил, как все лишь хотели
+Им попользовать вновь, получить ту любовь
+А затем в живот ранить в дуэли
+
+Он остался один, одинешенек на
+Едине с мыслями и прошедшим
+Он не знал, ожидает что там впереди
+Он устало планировал вечность
+
+Делать что-то теперь, чтобы дальше прожить
+Было крайне необходимо
+Раз путь, два путь, еще один миг
+И он третий проигнорирует
+
+Все кричали «вцепись ты в возможность,
+Все получится, только решись»
+Да пошли вы все лесом, как вы все умны
+Все кричать, что считаете верным
+
+Каждый зрит лишь своей жизни книгу
+И не
+Может знать, что для другого лучше,
+Если он не пройдет его жизненный путь
+Что наверное вовсе анриал
+
+И что делать, податься куда, вон средь всех
+Пацаненок с девченкою тащат
+Кто-то в бизнес подался, а кто-то в балет
+Ну красавчики, че там, удачи!
+
+Смотрит в зеркало он. Постарел, возмужал
+Но что делать – совсем непонятно
+Кажется, что куда ни пойди ни взгляни -
+Все не то и пропитано фальшью
+
+Тут истории для должен быть хиппи енд
+Но не здесь, не сейчас, может позже
+Он откроет дневник. И закроет его
+Или счастье найдет может все же.
+
+Он давно не испытывал счастья
+Но вот
+Он увидел и в мыслях «а вот бы»
+Вникнуть вглубь, пробудить бы чертог
+Ее настоящего опыта
+
+Не о практике речь, а о жизни такой
+Как была она вся без притворства
+Где и счастье и грусть и загоны порой
+Разные доставляли ей чувства
+
+Он давно не испытывал интереса такого
+Чтобы что-то … не сегодня …
+
+Взялся за перо и что-то начал писать
+Открывая книгу за книгой, нет – в крупную клетку тетрадь
+Да он мечтателем был, и как каждый из вас
+Искал себя – не нашёл, но не подался назад
+
+Бежать пока не найти, дышать пока течёт кровь
+В чем смысл жизни скажи. Прокрастинировать, воу
+Пытался его найти я, спрашивал у других
+Но видимо не судьба. Сойду я, отанови
+
+Кто-то кричит «я ищу». Я сам себя создаю
+Какой хотел бы увидеть я жизни ленту свою
+А ты пролистывай вновь. Поставь сердечко, смотри
+В рекомендованных вновь увидишь не себя ты
+
+Кто-то следит, мониторит, в массы транслирует все
+А кто-то мыслит и строит все, что задумывал он
+Да, он творит, созидает, себя в попытках раскрыть
+И мир понять, в них людей, только б не сбиться с пути
+
+Смотрит из башни и видит в луже своё отражение
+Сзади ещё два пытаются что-то сказать невпопад
+И перестав слушать и смахнув с плеча те творения
+Кирпичной кладки захлопнул дверь навека.
+
+
+Будем творить и создаватьc:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"reader","children":[["$","div",null,{"className":"meta","children":[["$","a",null,{"href":"/contents/","children":"Олды на месте"}]," / ","26.07.2018"]}],["$","h1",null,{"children":[["$","span",null,{"className":"icon","children":"😢"}],"Тексток плачевный"]}],"$undefined",["$","article",null,{"children":"$d"}],"$undefined","$undefined","$Le"]}],["$Lf"],"$L10"]}],"p":"$@11","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"tekstok-plachevnyy","s":["album","contents","years"]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2udoh4pxy1jos.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2jzagdef09bx8.js","async":true}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","header",null,{"children":[["$","a",null,{"href":"/","className":"brand","aria-label":"Hello, it’s me. Обложка.","children":"Hello, it’s me"}],["$","$L4",null,{}]]}],["$","main",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"reader","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","a",null,{"className":"button","href":"/contents/","children":"К содержанию →"}]]}],[]]}]}],["$","footer",null,{"children":[["$","span",null,{"children":"Миша Горелышев"}],["$","a",null,{"href":"/","children":"К обложке ↑"}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f4ed"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Тексток плачевный · Hello, it’s me"}],["$","meta","1",{"name":"description","content":"Он вернулся из дома. Домой. Там где дома · Не чувствовал себя спокойно"}],["$","meta","2",{"name":"author","content":"Миша Горелышев"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","link","4",{"rel":"canonical","href":"https://poem.harelyshau.dev/tekstok-plachevnyy/"}],["$","meta","5",{"property":"og:title","content":"Тексток плачевный · Hello, it’s me"}],["$","meta","6",{"property":"og:description","content":"Он вернулся из дома. Домой. Там где дома · Не чувствовал себя спокойно"}],["$","meta","7",{"property":"og:url","content":"https://poem.harelyshau.dev/tekstok-plachevnyy/"}],["$","meta","8",{"property":"og:site_name","content":"Hello, it’s me"}],["$","meta","9",{"property":"og:locale","content":"ru_RU"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Тексток плачевный · Hello, it’s me"}],["$","meta","12",{"name":"twitter:description","content":"Он вернулся из дома. Домой. Там где дома · Не чувствовал себя спокойно"}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$8"}},"u":"$@18","b":"AZzZHfaR1Lhe1H6AZkYeL"}
+19:I[22016,["$2","$3"],""]
+1a:I[83867,["$2","$3"],"Share"]
+1b:I[97367,["$2"],"OutletBoundary"]
+e:["$","div",null,{"className":"reader-nav","children":[["$","$L19",null,{"prefetch":false,"href":"/eto/","children":"← Назад"}],["$","$L1a","tekstok-plachevnyy",{"slug":"tekstok-plachevnyy"}],["$","$L19",null,{"prefetch":false,"href":"/trete-sentyabrya/","children":"Дальше →"}]]}]
+f:["$","script","script-0",{"src":"/_next/static/chunks/2-ue40fbvxqhl.js","async":true}]
+10:["$","$L1b",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+8:300
+1c:null
+18:true
+8:C
+a:"$undefined"
+7:"$undefined"
+17:"$undefined"
+11:"$undefined"

@@ -1,0 +1,101 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2jzagdef09bx8.js"
+3:"/_next/static/chunks/2-ue40fbvxqhl.js"
+4:I[83867,["$2","$3"],"Navigation"]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$2"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+14:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/2udoh4pxy1jos.css","style"]
+8:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",[["$","script","script-0",{"src":"/_next/static/chunks/2-ue40fbvxqhl.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+7:[["children",{"s":{"n":"slug","t":"d","k":"s-dnyom-rozhdeniya-mama","s":["album","contents","years"]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","s-dnyom-rozhdeniya-mama",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2udoh4pxy1jos.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2jzagdef09bx8.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","header",null,{"children":[["$","a",null,{"href":"/","className":"brand","aria-label":"Hello, it’s me. Обложка.","children":"Hello, it’s me"}],["$","$L4",null,{}]]}],["$","main",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"reader","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","a",null,{"className":"button","href":"/contents/","children":"К содержанию →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"children":[["$","span",null,{"children":"Миша Горелышев"}],["$","a",null,{"href":"/","children":"К обложке ↑"}]]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2udoh4pxy1jos.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"AZzZHfaR1Lhe1H6AZkYeL"}
+16:I[22016,["$2","$3"],""]
+17:I[83867,["$2","$3"],"Share"]
+8:C
+15:Tcad,Настроение не для стихов —
+Я лежу с псих больными в палате
+Слава богу не слышу их зов
+Их не вяжут с криками «хватит»
+
+Так себе получается стих
+Ну как есть, зато по-настоящему
+Не хотел бы я видеть всех их
+Хотел дома залипнуть бы в ящик
+
+С вами съездить и скушать десерт
+Я бы больше себе ну не взял
+Суть ведь здесь ну совсем не в еде
+В том всех вместе чтобы собрать
+
+Мы нечасто куда-то гоняем
+Предпочтительно дома сидим
+Почему — этого я не знаю
+Но хотелось бы то изменить
+
+Я не знаю, что будет в будущем
+Но хочу попытаться чуть-чуть
+И надеясь на светлое будущее
+Я в анкете для психов совру
+
+Я скажу, что остался один
+Что не вижу в пути перспектив
+Не хочу знать, что там впереди
+Я потерян и просто разбит
+
+Они думают, все это правда
+Но не знают, что это все так —
+Чепуха для притворства и армий
+Чтоб не тратить год жизни туда
+
+Все в порядке. Я целен и свеж
+Хоть не мылся три дня как считай
+Я внутри, я не запахом свеж
+Запах так себе. Лучше не знай
+
+Я хотел бы не быть здесь сегодня
+Я на пункт бы поехал к тебе
+Мы раздали б заказы, а после
+Провели вечер вместе. В семье
+
+Это редко, но лучше хоть так
+Чем никак и забить и забыть
+Мама, знай. Тебе я не враг
+Попрошу меня дурня простить
+
+Что не слушал, кричал, отстранялся
+Видел плохо в других, не в себе
+Что сказал, что хотел, не стеснялся
+(Думать стоило мне кое-где)
+
+Ты хорошая мама и, честно,
+Верю, знаю, что любишь всех нас
+Каждый раз ушам моим лестно,
+Когда слышно «горжусь я за вас»
+
+Я не знаю, за что тут гордиться
+Результат на глаза. Вроде норм
+Я доволен, что в этой семье
+мне случилось родиться
+Не хотел бы менять ничего
+
+Я желаю пытаться улучшить
+Быть спокойной, семейной. Уют
+Сохранять. И пускай будет круче
+Каждый день. И пускай дома ждут
+
+Забывая про прошлые горести,
+Простираться вперёд к вышине
+Подниматься, вставать, сколько сможется
+Мам,
+хороший
+ты человек.a:["$","section",null,{"className":"reader","children":[["$","div",null,{"className":"meta","children":[["$","a",null,{"href":"/contents/","children":"Hello, it’s me"}]," / ","15 августа 2019"]}],["$","h1",null,{"children":[["$","span",null,{"className":"icon","children":"👩🏻‍💼"}],"С днём рождения, Мама"]}],"$undefined",["$","article",null,{"children":"$15"}],"$undefined","$undefined",["$","div",null,{"className":"reader-nav","children":[["$","$L16",null,{"prefetch":false,"href":"/papa/","children":"← Назад"}],["$","$L17","s-dnyom-rozhdeniya-mama",{"slug":"s-dnyom-rozhdeniya-mama"}],["$","$L16",null,{"prefetch":false,"href":"/mozhet/","children":"Дальше →"}]]}]]}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f4ed"}]]
+d:null
+13:[["$","title","0",{"children":"С днём рождения, Мама · Hello, it’s me"}],["$","meta","1",{"name":"description","content":"Настроение не для стихов — · Я лежу с псих больными в палате"}],["$","meta","2",{"name":"author","content":"Миша Горелышев"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","link","4",{"rel":"canonical","href":"https://poem.harelyshau.dev/s-dnyom-rozhdeniya-mama/"}],["$","meta","5",{"property":"og:title","content":"С днём рождения, Мама · Hello, it’s me"}],["$","meta","6",{"property":"og:description","content":"Настроение не для стихов — · Я лежу с псих больными в палате"}],["$","meta","7",{"property":"og:url","content":"https://poem.harelyshau.dev/s-dnyom-rozhdeniya-mama/"}],["$","meta","8",{"property":"og:site_name","content":"Hello, it’s me"}],["$","meta","9",{"property":"og:locale","content":"ru_RU"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"С днём рождения, Мама · Hello, it’s me"}],["$","meta","12",{"name":"twitter:description","content":"Настроение не для стихов — · Я лежу с псих больными в палате"}]]

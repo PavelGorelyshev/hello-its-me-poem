@@ -1,0 +1,111 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2jzagdef09bx8.js"
+3:"/_next/static/chunks/2-ue40fbvxqhl.js"
+4:I[83867,["$2","$3"],"Navigation"]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$2"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+14:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/2udoh4pxy1jos.css","style"]
+8:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",[["$","script","script-0",{"src":"/_next/static/chunks/2-ue40fbvxqhl.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+7:[["children",{"s":{"n":"slug","t":"d","k":"kamen","s":["album","contents","years"]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","kamen",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2udoh4pxy1jos.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2jzagdef09bx8.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":[["$","header",null,{"children":[["$","a",null,{"href":"/","className":"brand","aria-label":"Hello, it’s me. Обложка.","children":"Hello, it’s me"}],["$","$L4",null,{}]]}],["$","main",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"reader","children":[["$","h1",null,{"children":"Страница не найдена"}],["$","a",null,{"className":"button","href":"/contents/","children":"К содержанию →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"children":[["$","span",null,{"children":"Миша Горелышев"}],["$","a",null,{"href":"/","children":"К обложке ↑"}]]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2udoh4pxy1jos.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"AZzZHfaR1Lhe1H6AZkYeL"}
+16:I[22016,["$2","$3"],""]
+17:I[83867,["$2","$3"],"Share"]
+8:C
+15:Tdfb,Если не Господь строит дом,
+то напрасно трудятся его строители (Пс. 126:1)
+
+Я в поисках твёрдого камня
+Для стройки, для нового дома
+Увидел я несколько разных
+Они мне пока не подходят
+
+Но знаешь, что кажется странным
+Без камня сейчас идёт стройка
+Не хочется дом безымянным
+Ещё меньше – чью-то постройку
+
+Предчувствую опасение
+Что стройка однажды закончится
+Тугая хрущёвка, полна угрызения
+Конечно – не то что мне хочется
+
+Домина со множеством комнат
+Но в каждой не хочется жить
+Жилище торжеств экономных
+.. Проект изменён был у них
+
+Есть страх, что неверный фундамент
+Не ту заложили основу
+«Скажите, а можно поправить?»
+Я понял. Уже будет дорого
+А сколько? Вы все же скажите
+Вопрос крайне принципиальный
+Я понял. Поднакопите
+Но стройки процесс продолжайте
+
+Нет. Стройку надо заканчивать
+Работнички, расходитесь
+Я лучше нигде. И лучше один
+За собой только вы приберитесь
+
+Я сел написать что за дом
+На месте трёх старых построим
+Вероятно немалым трудом
+Но он будет точно особенным
+
+Я жить буду в нем не один
+Возможно я буду не главным
+Но буду я в нем до седин
+Мы будем в нем постоянно
+
+Он будет расти вместе с нами
+В комфортном темпе для нас
+Мы будем его перестраивать
+Надеюсь не больше, чем раз
+
+…
+Пока рисовал я проект
+Заметил наглядную вещь
+Те старые три оказали эффект
+Не знаю, возможно ль их сжечь
+
+И надо ли это вообще
+Ведь разные это постройки
+Пусть рядом стоят. В них зажгу по свече
+Такая нелепая тройка
+
+А может когда-то снесу
+Не зная, возможно ли это
+Пока я на них посмотрю
+Как минимум это лето
+
+...А может быть я буду в них заходить
+Чтоб вспомнить, как строить не надо
+Ну ладно, я слишком, хватит мудрить
+Пользы там тоже навалом
+
+Со временем я наверно пойму
+Чего больше в этих домах
+Жизненных истин, себе что возьму
+Иль ненужный и втраченный прах
+
+Я думал, что в доме проблема
+Она оказалась поглубже
+Не в госте тут кажется дело
+Тут дело немножко потуже
+
+Штош, ладно, пора это вскапывать
+По камешкам шатким стучать
+Пошел я закладывать новый фундамент
+Надеюсь здесь не прогадатьa:["$","section",null,{"className":"reader","children":[["$","div",null,{"className":"meta","children":[["$","a",null,{"href":"/contents/","children":"Poem"}]," / ","27 августа 2020"]}],["$","h1",null,{"children":[["$","span",null,{"className":"icon","children":"🗻"}],"Камень"]}],"$undefined",["$","article",null,{"children":"$15"}],"$undefined","$undefined",["$","div",null,{"className":"reader-nav","children":[["$","$L16",null,{"prefetch":false,"href":"/idealnym/","children":"← Назад"}],["$","$L17","kamen",{"slug":"kamen"}],["$","$L16",null,{"prefetch":false,"href":"/khochu-drugoe/","children":"Дальше →"}]]}]]}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f4ed"}]]
+d:null
+13:[["$","title","0",{"children":"Камень · Hello, it’s me"}],["$","meta","1",{"name":"description","content":"Если не Господь строит дом, · то напрасно трудятся его строители (Пс. 126:1)"}],["$","meta","2",{"name":"author","content":"Миша Горелышев"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","link","4",{"rel":"canonical","href":"https://poem.harelyshau.dev/kamen/"}],["$","meta","5",{"property":"og:title","content":"Камень · Hello, it’s me"}],["$","meta","6",{"property":"og:description","content":"Если не Господь строит дом, · то напрасно трудятся его строители (Пс. 126:1)"}],["$","meta","7",{"property":"og:url","content":"https://poem.harelyshau.dev/kamen/"}],["$","meta","8",{"property":"og:site_name","content":"Hello, it’s me"}],["$","meta","9",{"property":"og:locale","content":"ru_RU"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Камень · Hello, it’s me"}],["$","meta","12",{"name":"twitter:description","content":"Если не Господь строит дом, · то напрасно трудятся его строители (Пс. 126:1)"}]]
